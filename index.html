@@ -1,0 +1,23 @@
+<html>
+ <head>
+  <title>Colors</title>
+  <script type= "text/javascript">
+   function changeColor(whatToChange,newColor)
+    {
+      if (whatToChange == "background")
+       document.body.style.backgroundColor=newColor;
+      else
+       document.body.style.color=newColor;       
+    }
+  </script>
+ </head>
+ <body>
+ <H1>TASMIYA's CODE</H1>
+ <br>
+ <br>
+ Background <input type = "text" size = "5" onchange="changeColor('background',this.value)">
+ <br>
+ <br>
+ Foreground <input type = "text" size = "5" onchange="changeColor('foreground',this.value)">
+ </body>
+</html>
